@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080808">
+  <title>k0xz</title>
   <link rel="icon" type="image/png" href="https://file.garden/avfrhhNmL46cQZyA/Untitled%20Design%20(2).png">
   <link rel="apple-touch-icon" href="https://file.garden/avfrhhNmL46cQZyA/Untitled%20Design%20(2).png"> 
-  <title>k0xz</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -33,20 +33,6 @@
         </div>
       </section>
 
-
-            <section class="audio-face audio-back glass" aria-label="Track information and credits" aria-hidden="true">
-              <div class="audio-back-title">CREDITS</div>
-              <div class="credit-group"><strong>Artist</strong><span id="credit-artist">ARTIST NAME</span></div>
-              <div class="credit-group"><strong>Track</strong><span id="credit-title">YOUR TRACK</span></div>
-              <div class="credit-group"><strong>Credits</strong><span id="track-credits">This track is currently playing as the background music.</span></div>
-              <div class="audio-back-progress"><span></span></div>
-              <a class="youtube-button" id="youtube-link" href="#" target="_blank" rel="noreferrer">Open on YouTube</a>
-              <button class="flip-link back-link" type="button" data-audio-flip>BACK TO PLAYER</button>
-            </section>
-          </div>
-          <audio id="profile-audio" preload="auto" autoplay loop></audio>
-        </div>
-      </section>
     </aside>
 
     <section class="profile-card">
@@ -74,15 +60,28 @@
         <h2 class="section-label">/ AUDIO</h2>
         <div class="audio-card" id="audio-card">
           <div class="audio-flip-inner" id="audio-flip-inner">
-            <section class="audio-face audio-front glass" aria-label="Audio player">
+            <section class="audio-face audio-front glass" aria-label="Audio player" aria-hidden="false">
               <div class="audio-topline"><span>NOW PLAYING</span><span class="audio-equalizer" aria-hidden="true"><i></i><i></i><i></i></span></div>
               <div class="track-art-large" id="track-art"><span>♪</span></div>
               <div class="audio-track-heading"><strong id="track-title">YOUR TRACK</strong><small id="track-artist">ARTIST NAME</small></div>
               <div class="audio-time-row"><span id="current-time">0:00</span><span id="duration">0:00</span></div>
               <input id="seek" class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Track progress">
               <div class="audio-volume-row"><button class="volume-toggle" id="volume-toggle" type="button" aria-label="Mute audio" title="Mute audio"><svg id="volume-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><input id="volume" class="volume" type="range" min="0" max="1" step="0.01" value="0.65" aria-label="Volume"></div>
-              <button class="flip-link" type="button" data-audio-flip>VIEW CREDITS</button>
+              <button class="flip-link" type="button" data-audio-flip></button>
             </section>
+            <section class="audio-face audio-back glass" aria-label="Track information and credits" aria-hidden="true">
+              <div class="audio-back-title">CREDITS</div>
+              <div class="credit-group"><strong>Artist</strong><span id="credit-artist">ARTIST NAME</span></div>
+              <div class="credit-group"><strong>Track</strong><span id="credit-title">YOUR TRACK</span></div>
+              <div class="credit-group"><strong>Credits</strong><span id="track-credits">This track is currently playing as the background music.</span></div>
+              <div class="audio-back-progress"><span></span></div>
+              <a class="youtube-button" id="youtube-link" href="#" target="_blank" rel="noreferrer">Open on YouTube</a>
+              <button class="flip-link back-link" type="button" data-audio-flip></button>
+            </section>
+          </div>
+          <audio id="profile-audio" preload="metadata" autoplay loop></audio>
+        </div>
+      </section>
     </aside>
   </main>
 </body>
