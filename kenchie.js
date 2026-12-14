@@ -30,10 +30,10 @@ const PROFILE_CONFIG = {
     discord: "https://discord.gg/nEPFkChbR", instagram: "https://www.instagram.com/k0xx.z7", tiktok: "https://www.tiktok.com/@raiyukench", facebook: "https://www.facebook.com/kenchie.pablo.triad"
   },
   websites: [
-    { name: "KONNICHIWA", tag: "MAIN", description: "website description", url: "https://konnichiwa.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/konchris.png" },
-    { name: "KENCHIE COF", tag: "WEB", description: "website description", url: "https://kenchie-xi.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/LOGOKENCHIE.png" },
-    { name: "CHAVEZ", tag: "COMMUNITY", description: "website description", url: "https://chavezzz.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/chavezlogo.gif" },
-    { name: "AL-FARSI", tag: "♱", description: "website description", url: "https://al-farsi.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/ALFARSI%20BG.png" }
+    { name: "KONNICHIWA", tag: "MAIN", description: "KONNICHIWA SAYONARA #kenchie #kyu", url: "https://konnichiwa.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/konchris.png" },
+    { name: "KENCHIE COF", tag: "WEB", description: "cof", url: "https://kenchie-xi.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/LOGOKENCHIE.png" },
+    { name: "CHAVEZ", tag: "COMMUNITY", description: "chavez community", url: "https://chavezzz.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/chavezlogo.gif" },
+    { name: "AL-FARSI", tag: "♱", description: "all hail al-farsi", url: "https://al-farsi.vercel.app/", image: "https://file.garden/avfrhhNmL46cQZyA/ALFARSI%20BG.png" }
   ]
 };
 
