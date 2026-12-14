@@ -9,7 +9,7 @@ const PROFILE_CONFIG = {
   quote: "",
   audio: { title: "Grown Woman", artist: "PARTYNEXTDOOR", src: "https://file.garden/avfrhhNmL46cQZyA/Grown%20Woman%20%5BcssJZZBNVLQ%5D.mp3", albumArt: "https://file.garden/avfrhhNmL46cQZyA/dadsadsa.jpg", credits: "", youtubeUrl: "https://youtu.be/cssJZZBNVLQ?si=6-ZMQm7d2IfjzaoK" },
   socials: {
-    instagram: "https://www.instagram.com/kyubreaux", tiktok: "https://www.tiktok.com/@kyuxzx", facebook: "https://www.facebook.com/kyubreaux", "
+    instagram: "https://www.instagram.com/", tiktok: "https://www.tiktok.com/@", facebook: "https://www.facebook.com/", discord: "https://discord.com/users/765156012503072788"
   },
 };
 
@@ -222,7 +222,7 @@ function toggleAudioCredits() {
   $("audio-card").querySelector(".audio-back").setAttribute("aria-hidden", String(!flipped));
 }
 
-
+// Clicking the card surface toggles the credits; controls and links keep their normal actions.
 $("audio-card").addEventListener("click", event => {
   if (event.target.closest("button, a, input, audio, label")) return;
   toggleAudioCredits();
