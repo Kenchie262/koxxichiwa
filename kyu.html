@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>k0xz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="kyu.css">
+  <script src="inspect.js" defer></script>
+  <script src="kyu.js" defer></script>
+</head>
+<body class="page-entering"><div class="page-transition" aria-hidden="true"></div>
+  <div class="custom-cursor" aria-hidden="true"><span></span></div>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+  <main class="layout">
+    <aside class="side side-left">
+      <section class="side-section">
+        <h2 class="section-label">/ LIVE ACTIVITY</h2>
+        <div class="glass activity-card">
+          <div class="activity-art" id="activity-art"><span></span></div>
+          <div class="activity-copy">
+            <span class="eyebrow">ACTIVITY</span>
+            <strong id="activity-name">Connecting to Discord...</strong>
+            <small id="activity-detail">Waiting for live status</small>
+          </div>
+          <span class="status-dot" id="status-dot"></span>
+        </div>
+      </section>
+
+
+            <section class="audio-face audio-back glass" aria-label="Track information and credits" aria-hidden="true">
+              <div class="audio-back-title">CREDITS</div>
+              <div class="credit-group"><strong>Artist</strong><span id="credit-artist">ARTIST NAME</span></div>
+              <div class="credit-group"><strong>Track</strong><span id="credit-title">YOUR TRACK</span></div>
+              <div class="credit-group"><strong>Credits</strong><span id="track-credits">This track is currently playing as the background music.</span></div>
+              <div class="audio-back-progress"><span></span></div>
+              <a class="youtube-button" id="youtube-link" href="#" target="_blank" rel="noreferrer">Open on YouTube</a>
+              <button class="flip-link back-link" type="button" data-audio-flip>BACK TO PLAYER</button>
+            </section>
+          </div>
+          <audio id="profile-audio" preload="auto" autoplay loop></audio>
+        </div>
+      </section>
+    </aside>
+
+    <section class="profile-card">
+      <div class="profile-banner" aria-hidden="true"><img id="profile-banner-image" alt=""></div>
+      <div class="cover-title" id="cover-title"></div>
+      <div class="avatar-wrap">
+        <img id="discord-avatar" class="avatar" alt="Discord profile avatar" src="">
+        <span class="avatar-fallback" id="avatar-fallback">K</span>
+        <img id="avatar-decoration" class="avatar-decoration" alt="" aria-hidden="true">
+      </div>
+      <h1 id="display-name"></h1>
+      <div class="role-pill" id="profile-tag"></div>
+      <p class="discord-handle" id="discord-handle"></p>
+      <p class="bio" id="profile-bio"></p>
+      <div class="divider"></div>
+      <p class="quote" id="profile-quote"></p>
+      <nav class="socials" aria-label="Social links">
+        <a href="#" data-social="instagram" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+        <a href="#" data-social="tiktok" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.6 8.2a6.8 6.8 0 0 1-4.2-1.5v8.1a5.5 5.5 0 1 1-5.5-5.5c.4 0 .8 0 1.2.1v3a2.6 2.6 0 1 0 1.5 2.4V2.5h3a4 4 0 0 0 4 3.7z"/></svg></a>
+        <a href="#" data-social="facebook" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.5V13h2.8v8z"/></svg></a>
+      </nav>
+    </section>
+    <aside class="side side-right">
+      <section class="side-section audio-section">
+        <h2 class="section-label">/ AUDIO</h2>
+        <div class="audio-card" id="audio-card">
+          <div class="audio-flip-inner" id="audio-flip-inner">
+            <section class="audio-face audio-front glass" aria-label="Audio player">
+              <div class="audio-topline"><span>NOW PLAYING</span><span class="audio-equalizer" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <div class="track-art-large" id="track-art"><span>♪</span></div>
+              <div class="audio-track-heading"><strong id="track-title">YOUR TRACK</strong><small id="track-artist">ARTIST NAME</small></div>
+              <div class="audio-time-row"><span id="current-time">0:00</span><span id="duration">0:00</span></div>
+              <input id="seek" class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Track progress">
+              <div class="audio-volume-row"><button class="volume-toggle" id="volume-toggle" type="button" aria-label="Mute audio" title="Mute audio"><svg id="volume-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><input id="volume" class="volume" type="range" min="0" max="1" step="0.01" value="0.65" aria-label="Volume"></div>
+              <button class="flip-link" type="button" data-audio-flip>VIEW CREDITS</button>
+            </section>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#020704">
+    <title></title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+    <script src="inspect.js" defer></script>
+</head>
+<body>
+    <main class="terminal-stage">
+        <section class="terminal" aria-label="Page access terminal">
+            <div class="terminal-bar">
+                <div class="window-dots" aria-hidden="true">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                </div>
+                <span class="terminal-caption">k0xxichiwa:~</span>
+            </div>
+
+            <div class="terminal-content">
+                <p class="terminal-line" data-typing="└────@kenchie : connecting to k0xxichiwa..."></p>
+                <p class="terminal-line" data-typing="└────@kenchie : accessing bypass..."></p>
+                <p class="terminal-line" data-typing="└────@kenchie : bypassing security..."></p>
+                <p class="terminal-line" data-typing="└────@kenchie : security bypassed"></p>
+                <p class="terminal-line" data-typing="└────@kenchie : kenchie on top !"></p>
+                <p class="terminal-line" data-typing="└────@kenchie : decrypting profile://"><span class="typed-preview"></span></p>
+                <form id="profile-form" autocomplete="off">
+                    <label class="prompt-line" for="profile-input" id="prompt-line">
+                        <span aria-hidden="true">›</span>
+                        <input
+                            id="profile-input"
+                            name="profile"
+                            type="text"
+                            placeholder="type a profile name..."
+                            aria-label="Type a profile name"
+                            autocapitalize="none"
+                            spellcheck="false"
+                            autofocus
+                        >
+                        <span class="prompt-cursor" aria-hidden="true"></span>
+                    </label>
+                    <p class="terminal-message" id="terminal-message" aria-live="polite"> </p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

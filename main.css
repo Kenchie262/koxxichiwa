@@ -1,0 +1,151 @@
+* { box-sizing: border-box; }
+
+:root {
+    color-scheme: dark;
+    --page-bg: #000000;
+    --panel-bg: #030303;
+    --panel-bar: #080808;
+    --outline: #f2f2f2;
+    --main-text: #f4f4f4;
+    --muted-text: #a6a6a6;
+    --placeholder: #777777;
+    --error-text: #d0d0d0;
+}
+
+html, body { width: 100%; min-height: 100%; margin: 0; }
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: hidden;
+    background: var(--page-bg);
+    color: var(--main-text);
+    font-family: "Courier New", Courier, monospace;
+}
+
+.terminal-stage {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 32px;
+}
+
+.terminal {
+    width: min(860px, 94vw);
+    min-height: 250px;
+    overflow: hidden;
+    border: 1.5px solid var(--outline);
+    border-radius: 14px;
+    background: var(--panel-bg);
+    box-shadow: 0 0 34px rgba(255, 255, 255, .075), inset 0 0 30px rgba(255, 255, 255, .018);
+}
+
+.terminal-bar {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 19px;
+    border-bottom: 1px solid rgba(255, 255, 255, .55);
+    background: var(--panel-bar);
+}
+
+.window-dots { display: flex; align-items: center; gap: 9px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: block; }
+.dot-red { background: #777777; }
+.dot-yellow { background: #999999; }
+.dot-green { background: #cfcfcf; }
+.terminal-caption { color: var(--muted-text); font-size: 12px; letter-spacing: .06em; }
+
+.terminal-content { padding: 31px 34px 27px; }
+.terminal-line {
+    min-height: 20px;
+    margin: 0 0 12px;
+    color: var(--main-text);
+    font-size: 16px;
+    line-height: 1.35;
+    font-weight: 600;
+    text-shadow: 0 0 9px rgba(255, 255, 255, .12);
+}
+.typed-preview { color: var(--main-text); }
+
+.prompt-line {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 27px;
+    color: var(--main-text);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: text;
+}
+#profile-input {
+    width: min(72%, 480px);
+    min-width: 130px;
+    padding: 2px 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--main-text);
+    caret-color: var(--main-text);
+    font: inherit;
+    letter-spacing: .01em;
+}
+#profile-input::placeholder { color: var(--placeholder); opacity: .9; }
+.prompt-cursor {
+    width: 10px;
+    height: 19px;
+    margin-left: -6px;
+    background: var(--main-text);
+    animation: blink 1s steps(2, start) infinite;
+}
+.terminal-message {
+    min-height: 20px;
+    margin: 13px 0 0 19px;
+    color: var(--error-text);
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: .08em;
+    font-weight: 700;
+}
+.terminal-message.is-success {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(255, 255, 255, .28);
+}
+.terminal-message.is-error {
+    color: #bdbdbd;
+}
+.terminal-line.is-typing::after {
+    content: "▋";
+    display: inline-block;
+    margin-left: 3px;
+    animation: blink 1s steps(2, start) infinite;
+}
+.prompt-line { opacity: 0; transition: opacity .3s ease; }
+.prompt-line.is-ready { opacity: 1; }
+@keyframes blink { to { visibility: hidden; } }
+
+@media (max-width: 600px) {
+    .terminal-stage { padding: 18px; }
+    .terminal { width: 100%; min-height: 215px; }
+    .terminal-bar { min-height: 39px; padding: 0 13px; }
+    .terminal-content { padding: 25px 19px 21px; }
+    .terminal-line, .prompt-line { font-size: 13px; }
+    .terminal-line { min-height: 17px; margin-bottom: 10px; }
+    #profile-input { min-width: 100px; }
+    .terminal-message { font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .prompt-cursor, .terminal-line.is-typing::after { animation: none; }
+    .prompt-line { transition: none; }
+}
+
+
+/* Fade the terminal out smoothly before opening the selected profile. */
+body{opacity:1;transition:opacity .62s ease,filter .62s ease}
+body.page-leaving{opacity:0;filter:blur(5px)}
+.terminal-stage{transition:transform .62s cubic-bezier(.2,.7,.2,1)}
+body.page-leaving .terminal-stage{transform:scale(.985)}
+@media(prefers-reduced-motion:reduce){body,.terminal-stage{transition:none!important}}
