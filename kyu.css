@@ -446,5 +446,3 @@ body.page-entered .layout{
 @media (prefers-reduced-motion: reduce) {
   .layout { animation: none !important; translate: 0 0 !important; }
 }
-
-
