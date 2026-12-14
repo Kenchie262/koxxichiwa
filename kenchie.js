@@ -1,4 +1,3 @@
-
 const PROFILE_CONFIG = {
   discordUserId: "444393598621057054",
   displayName: "",
