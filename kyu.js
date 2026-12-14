@@ -215,11 +215,21 @@ audio.loop = true;
 syncVolumeIcon();
 
 
-document.querySelectorAll("[data-audio-flip]").forEach(button => button.addEventListener("click", () => {
+function toggleAudioCredits() {
   const card = $("audio-card");
   const flipped = card.classList.toggle("is-flipped");
-  document.querySelector(".audio-front").setAttribute("aria-hidden", String(flipped));
-  document.querySelector(".audio-back").setAttribute("aria-hidden", String(!flipped));
+  $("audio-card").querySelector(".audio-front").setAttribute("aria-hidden", String(flipped));
+  $("audio-card").querySelector(".audio-back").setAttribute("aria-hidden", String(!flipped));
+}
+
+
+$("audio-card").addEventListener("click", event => {
+  if (event.target.closest("button, a, input, audio, label")) return;
+  toggleAudioCredits();
+});
+document.querySelectorAll("[data-audio-flip]").forEach(button => button.addEventListener("click", event => {
+  event.stopPropagation();
+  toggleAudioCredits();
 }));
 
 window.addEventListener("DOMContentLoaded", () => {
